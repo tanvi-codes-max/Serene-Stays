@@ -1,5 +1,7 @@
 # Serene Stays
 
+**Live demo:** [serene-stays-swart.vercel.app](https://serene-stays-swart.vercel.app)
+
 Serene Stays is a demo hotel search and booking app built with React, Node.js, Express, and MongoDB.
 
 ## Features

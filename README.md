@@ -1,6 +1,6 @@
 # Serene Stays
 
-Serene Stays is a demo hotel search and booking app built with React, Node.js, Express, and MongoDB.
+Serene Stays is a  hotel search and booking app built with React, Node.js, Express, and MongoDB.
 
 ## Features
 
